@@ -1,0 +1,14 @@
+# Local Gitea source repository
+/gitea/
+
+# Local Gitea verification repository
+/gitea-verification-work/
+
+# Local/runtime database and generated data
+/gitea/data/
+/gitea/custom/conf/app.ini
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
